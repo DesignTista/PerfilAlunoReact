@@ -12,8 +12,8 @@ function Pessoa({name,idade,profissao,foto,nasc,tele,curso,cpf,rg,RS,empresa,n})
             <p>Data de Nascimento: {nasc}</p>
             <p>Contato: {tele}</p>
             <p>Cursando: {curso}</p>
-            <p>Cpf: {cpf}</p>
-            <p>Rg: {rg} </p>
+            <p>CPF: {cpf}</p>
+            <p>RG: {rg} </p>
             <p>RS: {RS}</p>
             <p>Empresa afiliado: {empresa}</p>
             <p>Numero chamada: {n}</p>
